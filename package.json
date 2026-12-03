@@ -1,0 +1,11 @@
+{
+  "name": "u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A Node program that writes one line to /output/entry.txt: the make.fun entry for the late-for-work excuse contest, a dog asleep on a stranger's foot on the 8:40",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
